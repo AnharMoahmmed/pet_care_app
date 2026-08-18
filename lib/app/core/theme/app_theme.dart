@@ -17,23 +17,30 @@ class AppTheme {
         error: AppColors.error,
         brightness: Brightness.light,
       ),
-      textTheme: GoogleFonts.poppinsTextTheme().copyWith(
-        displayLarge: GoogleFonts.poppins(
+      textTheme: GoogleFonts.fredokaTextTheme().copyWith(
+        displayLarge: GoogleFonts.fredoka(
           fontSize: 32,
-          fontWeight: FontWeight.bold,
+          fontWeight: FontWeight.w700, // Bold
           color: AppColors.textPrimary,
         ),
-        titleLarge: GoogleFonts.poppins(
+        titleLarge: GoogleFonts.fredoka(
           fontSize: 20,
-          fontWeight: FontWeight.w600,
+          fontWeight: FontWeight.w600, // Semi-Bold
           color: AppColors.textPrimary,
         ),
-        bodyLarge: GoogleFonts.poppins(
+        titleMedium: GoogleFonts.fredoka(
           fontSize: 16,
+          fontWeight: FontWeight.w600, // Semi-Bold
           color: AppColors.textPrimary,
         ),
-        bodyMedium: GoogleFonts.poppins(
+        bodyLarge: GoogleFonts.fredoka(
+          fontSize: 16,
+          fontWeight: FontWeight.w400, // Regular
+          color: AppColors.textPrimary,
+        ),
+        bodyMedium: GoogleFonts.fredoka(
           fontSize: 14,
+          fontWeight: FontWeight.w400, // Regular
           color: AppColors.textSecondary,
         ),
       ),
@@ -42,8 +49,8 @@ class AppTheme {
         backgroundColor: Colors.transparent,
         centerTitle: true,
         iconTheme: const IconThemeData(color: AppColors.textPrimary),
-        titleTextStyle: GoogleFonts.poppins(
-          fontSize: 18,
+        titleTextStyle: GoogleFonts.fredoka(
+          fontSize: 20,
           fontWeight: FontWeight.w600,
           color: AppColors.textPrimary,
         ),
@@ -51,9 +58,10 @@ class AppTheme {
       cardTheme: CardThemeData(
         color: AppColors.card,
         elevation: 2,
-        shadowColor: Colors.black.withValues(alpha: 0.05),
+        shadowColor: AppColors.black.withValues(alpha: 0.06),
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
+          side: const BorderSide(color: AppColors.lightGrey, width: 0.5),
         ),
       ),
       inputDecorationTheme: InputDecorationTheme(
@@ -81,7 +89,7 @@ class AppTheme {
           shape: RoundedRectangleBorder(
             borderRadius: BorderRadius.circular(12),
           ),
-          textStyle: GoogleFonts.poppins(
+          textStyle: GoogleFonts.fredoka(
             fontSize: 16,
             fontWeight: FontWeight.w600,
           ),
@@ -94,17 +102,17 @@ class AppTheme {
     return ThemeData(
       useMaterial3: true,
       brightness: Brightness.dark,
-      primaryColor: AppColors.primaryLight,
+      primaryColor: AppColors.primary,
       scaffoldBackgroundColor: AppColors.darkBackground,
       colorScheme: ColorScheme.fromSeed(
-        seedColor: AppColors.primaryLight,
-        primary: AppColors.primaryLight,
+        seedColor: AppColors.primary,
+        primary: AppColors.primary,
         secondary: AppColors.secondary,
         surface: AppColors.darkSurface,
         error: AppColors.error,
         brightness: Brightness.dark,
       ),
-      textTheme: GoogleFonts.poppinsTextTheme(ThemeData.dark().textTheme),
+      textTheme: GoogleFonts.fredokaTextTheme(ThemeData.dark().textTheme),
     );
   }
 }

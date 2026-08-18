@@ -1,37 +1,47 @@
 import 'package:flutter/material.dart';
 
 abstract class AppColors {
-  // Primary Palette (Teal & Emerald)
-  static const Color primary = Color(0xFF0F766E);
-  static const Color primaryLight = Color(0xFF14B8A6);
-  static const Color primaryDark = Color(0xFF115E59);
+  // PRIMARY
+  static const Color primary = Color(0xFF5CB15A);
+  static const Color primaryLight = Color(0xFF7EC87C);
+  static const Color primaryDark = Color(0xFF439242);
 
-  // Accent & Secondary (Warm Coral & Amber)
-  static const Color secondary = Color(0xFFF97316);
-  static const Color accent = Color(0xFFF59E0B);
-  static const Color info = Color(0xFF3B82F6);
-  static const Color success = Color(0xFF10B981);
-  static const Color warning = Color(0xFFEAB308);
-  static const Color error = Color(0xFFEF4444);
+  // SECONDARY
+  static const Color white = Color(0xFFFFFFFF);
+  static const Color lightGrey = Color(0xFFD4D4D4);
+  static const Color black = Color(0xFF000000);
 
-  // Backgrounds & Surfaces (Light)
-  static const Color background = Color(0xFFF8FAFC);
+  // OTHER
+  static const Color yellow = Color(0xFFF0BB22);
+  static const Color mutedBlue = Color(0xFF7A86AE);
+  static const Color red = Color(0xFFE54D4D);
+
+  // Functional Assignments
+  static const Color secondary = yellow;
+  static const Color accent = mutedBlue;
+  static const Color info = mutedBlue;
+  static const Color success = primary;
+  static const Color warning = yellow;
+  static const Color error = red;
+
+  // Backgrounds & Surfaces
+  static const Color background = Color(0xFFF9FBF8);
   static const Color surface = Color(0xFFFFFFFF);
-  static const Color surfaceSubtle = Color(0xFFF1F5F9);
+  static const Color surfaceSubtle = Color(0xFFF4F4F4);
   static const Color card = Color(0xFFFFFFFF);
 
   // Dark Theme Colors
-  static const Color darkBackground = Color(0xFF0F172A);
-  static const Color darkSurface = Color(0xFF1E293B);
-  static const Color darkCard = Color(0xFF334155);
+  static const Color darkBackground = Color(0xFF121212);
+  static const Color darkSurface = Color(0xFF1E1E1E);
+  static const Color darkCard = Color(0xFF262626);
 
   // Text Colors
-  static const Color textPrimary = Color(0xFF0F172A);
-  static const Color textSecondary = Color(0xFF64748B);
-  static const Color textLight = Color(0xFF94A3B8);
+  static const Color textPrimary = Color(0xFF000000);
+  static const Color textSecondary = Color(0xFF7A86AE);
+  static const Color textLight = Color(0xFFD4D4D4);
   static const Color textWhite = Color(0xFFFFFFFF);
 
   // Dividers & Borders
-  static const Color border = Color(0xFFE2E8F0);
-  static const Color divider = Color(0xFFCBD5E1);
+  static const Color border = Color(0xFFD4D4D4);
+  static const Color divider = Color(0xFFD4D4D4);
 }
