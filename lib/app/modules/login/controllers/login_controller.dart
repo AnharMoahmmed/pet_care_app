@@ -14,23 +14,11 @@ class LoginController extends GetxController {
   }
 
   void login() async {
-    if (emailController.text.trim().isEmpty || passwordController.text.isEmpty) {
-      Get.snackbar(
-        'Required Fields',
-        'Please enter both email and password',
-        snackPosition: SnackPosition.BOTTOM,
-        backgroundColor: Colors.redAccent,
-        colorText: Colors.white,
-        margin: const EdgeInsets.all(16),
-      );
-      return;
-    }
-
     isLoading.value = true;
-    await Future.delayed(const Duration(seconds: 1));
+    await Future.delayed(const Duration(milliseconds: 300));
     isLoading.value = false;
 
-    Get.offNamed(Routes.home);
+    Get.offAllNamed(Routes.home);
   }
 
   @override

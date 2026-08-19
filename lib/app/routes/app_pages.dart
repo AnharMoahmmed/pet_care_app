@@ -1,9 +1,9 @@
 import 'package:get/get.dart';
 
-import '../modules/home/bindings/home_binding.dart';
-import '../modules/home/views/home_view.dart';
 import '../modules/login/bindings/login_binding.dart';
 import '../modules/login/views/login_view.dart';
+import '../modules/main_nav/bindings/main_nav_binding.dart';
+import '../modules/main_nav/views/main_nav_view.dart';
 import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/pet_details/bindings/pet_details_binding.dart';
@@ -24,8 +24,8 @@ class AppPages {
     ),
     GetPage(
       name: Paths.home,
-      page: () => const HomeView(),
-      binding: HomeBinding(),
+      page: () => const MainNavView(),
+      binding: MainNavBinding(),
       transition: Transition.fadeIn,
     ),
     GetPage(
