@@ -1,6 +1,7 @@
 import 'package:get/get.dart';
 import 'package:pet_care/app/data/providers/pet_provider.dart';
 import 'package:pet_care/app/modules/home/controllers/home_controller.dart';
+import 'package:pet_care/app/modules/shop/controllers/shop_controller.dart';
 import '../controllers/main_nav_controller.dart';
 
 class MainNavBinding extends Bindings {
@@ -11,5 +12,6 @@ class MainNavBinding extends Bindings {
     Get.lazyPut<HomeController>(
       () => HomeController(petProvider: Get.find<PetProvider>()),
     );
+    Get.lazyPut<ShopController>(() => ShopController());
   }
 }

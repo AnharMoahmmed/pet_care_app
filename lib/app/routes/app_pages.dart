@@ -8,6 +8,11 @@ import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/pet_details/bindings/pet_details_binding.dart';
 import '../modules/pet_details/views/pet_details_view.dart';
+import '../modules/shop/bindings/shop_binding.dart';
+import '../modules/shop/views/cart_view.dart';
+import '../modules/shop/views/product_details_view.dart';
+import '../modules/shop/views/retail_stores_view.dart';
+import '../modules/shop/views/shop_view.dart';
 import 'app_routes.dart';
 
 class AppPages {
@@ -38,6 +43,30 @@ class AppPages {
       name: Paths.petDetails,
       page: () => const PetDetailsView(),
       binding: PetDetailsBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.shop,
+      page: () => const ShopView(),
+      binding: ShopBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.productDetails,
+      page: () => const ProductDetailsView(),
+      binding: ShopBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.cart,
+      page: () => const CartView(),
+      binding: ShopBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.retailStores,
+      page: () => const RetailStoresView(),
+      binding: ShopBinding(),
       transition: Transition.rightToLeftWithFade,
     ),
   ];

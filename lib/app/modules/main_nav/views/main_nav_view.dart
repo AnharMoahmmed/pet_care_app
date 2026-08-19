@@ -4,6 +4,7 @@ import '../../../core/values/app_colors.dart';
 import '../../home/views/home_view.dart';
 import '../../pet_health/views/pet_health_view.dart';
 import '../../pet_profile/views/pet_profile_view.dart';
+import '../../shop/views/shop_view.dart';
 import '../../track/views/track_view.dart';
 import '../controllers/main_nav_controller.dart';
 
@@ -14,7 +15,7 @@ class MainNavView extends GetView<MainNavController> {
     const HomeView(),
     const PetHealthView(),
     const TrackView(),
-    const PetHealthView(), // Manage / Appointments
+    const ShopView(),
     const PetProfileView(),
   ];
 
@@ -36,7 +37,7 @@ class MainNavView extends GetView<MainNavController> {
             backgroundColor: AppColors.primary,
             type: BottomNavigationBarType.fixed,
             selectedItemColor: AppColors.white,
-            unselectedItemColor: Color(0xB2FFFFFF),
+            unselectedItemColor: const Color(0xB2FFFFFF),
             selectedLabelStyle: const TextStyle(
               fontSize: 10,
               fontWeight: FontWeight.bold,
@@ -63,8 +64,8 @@ class MainNavView extends GetView<MainNavController> {
                 label: 'EXPLORE',
               ),
               BottomNavigationBarStyleItem(
-                icon: Icon(Icons.assignment_outlined),
-                activeIcon: Icon(Icons.assignment_rounded),
+                icon: Icon(Icons.shopping_bag_outlined),
+                activeIcon: Icon(Icons.shopping_bag_rounded),
                 label: 'MANAGE',
               ),
               BottomNavigationBarStyleItem(

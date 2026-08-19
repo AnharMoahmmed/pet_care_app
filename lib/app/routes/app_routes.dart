@@ -4,6 +4,10 @@ abstract class Routes {
   static const home = Paths.home;
   static const login = Paths.login;
   static const petDetails = Paths.petDetails;
+  static const shop = Paths.shop;
+  static const productDetails = Paths.productDetails;
+  static const cart = Paths.cart;
+  static const retailStores = Paths.retailStores;
 }
 
 abstract class Paths {
@@ -12,4 +16,8 @@ abstract class Paths {
   static const home = '/home';
   static const login = '/login';
   static const petDetails = '/pet-details';
+  static const shop = '/shop';
+  static const productDetails = '/product-details';
+  static const cart = '/cart';
+  static const retailStores = '/retail-stores';
 }
