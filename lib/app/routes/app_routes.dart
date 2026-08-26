@@ -14,6 +14,9 @@ abstract class Routes {
   static const reviews = Paths.reviews;
   static const addReview = Paths.addReview;
   static const notifications = Paths.notifications;
+  static const userProfile = Paths.userProfile;
+  static const addDevice = Paths.addDevice;
+  static const addPets = Paths.addPets;
 }
 
 abstract class Paths {
@@ -32,4 +35,7 @@ abstract class Paths {
   static const reviews = '/reviews';
   static const addReview = '/add-review';
   static const notifications = '/notifications';
+  static const userProfile = '/user-profile';
+  static const addDevice = '/add-device';
+  static const addPets = '/add-pets';
 }

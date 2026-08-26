@@ -10,6 +10,10 @@ import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/pet_details/bindings/pet_details_binding.dart';
 import '../modules/pet_details/views/pet_details_view.dart';
+import '../modules/profile/bindings/profile_binding.dart';
+import '../modules/profile/views/add_device_view.dart';
+import '../modules/profile/views/add_pets_view.dart';
+import '../modules/profile/views/user_profile_view.dart';
 import '../modules/reviews/bindings/reviews_binding.dart';
 import '../modules/reviews/views/add_review_view.dart';
 import '../modules/reviews/views/reviews_view.dart';
@@ -112,6 +116,24 @@ class AppPages {
       name: Paths.notifications,
       page: () => const NotificationsView(),
       binding: NotificationsBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.userProfile,
+      page: () => const UserProfileView(),
+      binding: ProfileBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.addDevice,
+      page: () => const AddDeviceView(),
+      binding: ProfileBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.addPets,
+      page: () => const AddPetsView(),
+      binding: ProfileBinding(),
       transition: Transition.rightToLeftWithFade,
     ),
   ];

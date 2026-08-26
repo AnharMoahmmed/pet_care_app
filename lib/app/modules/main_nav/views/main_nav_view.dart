@@ -3,7 +3,7 @@ import 'package:get/get.dart';
 import '../../../core/values/app_colors.dart';
 import '../../home/views/home_view.dart';
 import '../../pet_health/views/pet_health_view.dart';
-import '../../pet_profile/views/pet_profile_view.dart';
+import '../../profile/views/user_profile_view.dart';
 import '../../shop/views/shop_view.dart';
 import '../../track/views/track_view.dart';
 import '../controllers/main_nav_controller.dart';
@@ -16,7 +16,7 @@ class MainNavView extends GetView<MainNavController> {
     const PetHealthView(),
     const TrackView(),
     const ShopView(),
-    const PetProfileView(),
+    const UserProfileView(),
   ];
 
   @override
@@ -69,8 +69,8 @@ class MainNavView extends GetView<MainNavController> {
                 label: 'MANAGE',
               ),
               BottomNavigationBarStyleItem(
-                icon: Icon(Icons.pets_outlined),
-                activeIcon: Icon(Icons.pets_rounded),
+                icon: Icon(Icons.person_outline),
+                activeIcon: Icon(Icons.person_rounded),
                 label: 'PROFILE',
               ),
             ],
