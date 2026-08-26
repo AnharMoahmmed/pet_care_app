@@ -4,10 +4,15 @@ import '../modules/login/bindings/login_binding.dart';
 import '../modules/login/views/login_view.dart';
 import '../modules/main_nav/bindings/main_nav_binding.dart';
 import '../modules/main_nav/views/main_nav_view.dart';
+import '../modules/notifications/bindings/notifications_binding.dart';
+import '../modules/notifications/views/notifications_view.dart';
 import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/pet_details/bindings/pet_details_binding.dart';
 import '../modules/pet_details/views/pet_details_view.dart';
+import '../modules/reviews/bindings/reviews_binding.dart';
+import '../modules/reviews/views/add_review_view.dart';
+import '../modules/reviews/views/reviews_view.dart';
 import '../modules/services/bindings/services_binding.dart';
 import '../modules/services/views/book_appointment_view.dart';
 import '../modules/services/views/provider_details_view.dart';
@@ -89,6 +94,24 @@ class AppPages {
       name: Paths.bookAppointment,
       page: () => const BookAppointmentView(),
       binding: ServicesBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.reviews,
+      page: () => const ReviewsView(),
+      binding: ReviewsBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.addReview,
+      page: () => const AddReviewView(),
+      binding: ReviewsBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.notifications,
+      page: () => const NotificationsView(),
+      binding: NotificationsBinding(),
       transition: Transition.rightToLeftWithFade,
     ),
   ];

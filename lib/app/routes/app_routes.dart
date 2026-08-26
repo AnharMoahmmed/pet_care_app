@@ -11,6 +11,9 @@ abstract class Routes {
   static const services = Paths.services;
   static const providerDetails = Paths.providerDetails;
   static const bookAppointment = Paths.bookAppointment;
+  static const reviews = Paths.reviews;
+  static const addReview = Paths.addReview;
+  static const notifications = Paths.notifications;
 }
 
 abstract class Paths {
@@ -26,4 +29,7 @@ abstract class Paths {
   static const services = '/services';
   static const providerDetails = '/provider-details';
   static const bookAppointment = '/book-appointment';
+  static const reviews = '/reviews';
+  static const addReview = '/add-review';
+  static const notifications = '/notifications';
 }
