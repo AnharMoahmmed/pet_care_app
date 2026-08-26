@@ -8,6 +8,10 @@ import '../modules/onboarding/bindings/onboarding_binding.dart';
 import '../modules/onboarding/views/onboarding_view.dart';
 import '../modules/pet_details/bindings/pet_details_binding.dart';
 import '../modules/pet_details/views/pet_details_view.dart';
+import '../modules/services/bindings/services_binding.dart';
+import '../modules/services/views/book_appointment_view.dart';
+import '../modules/services/views/provider_details_view.dart';
+import '../modules/services/views/services_view.dart';
 import '../modules/shop/bindings/shop_binding.dart';
 import '../modules/shop/views/cart_view.dart';
 import '../modules/shop/views/product_details_view.dart';
@@ -67,6 +71,24 @@ class AppPages {
       name: Paths.retailStores,
       page: () => const RetailStoresView(),
       binding: ShopBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.services,
+      page: () => const ServicesView(),
+      binding: ServicesBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.providerDetails,
+      page: () => const ProviderDetailsView(),
+      binding: ServicesBinding(),
+      transition: Transition.rightToLeftWithFade,
+    ),
+    GetPage(
+      name: Paths.bookAppointment,
+      page: () => const BookAppointmentView(),
+      binding: ServicesBinding(),
       transition: Transition.rightToLeftWithFade,
     ),
   ];

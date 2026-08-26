@@ -8,6 +8,9 @@ abstract class Routes {
   static const productDetails = Paths.productDetails;
   static const cart = Paths.cart;
   static const retailStores = Paths.retailStores;
+  static const services = Paths.services;
+  static const providerDetails = Paths.providerDetails;
+  static const bookAppointment = Paths.bookAppointment;
 }
 
 abstract class Paths {
@@ -20,4 +23,7 @@ abstract class Paths {
   static const productDetails = '/product-details';
   static const cart = '/cart';
   static const retailStores = '/retail-stores';
+  static const services = '/services';
+  static const providerDetails = '/provider-details';
+  static const bookAppointment = '/book-appointment';
 }
